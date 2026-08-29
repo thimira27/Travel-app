@@ -1,0 +1,6 @@
+{
+  "name": "LankaDMC Business Inquiry & Billing Suite",
+  "description": "Internal DMC Business Inquiry & Billing desktop application for Sri Lankan travel companies featuring SQLite persistence, billing calculations, draft/finalization locking workflow, PDF generation, and audit trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
